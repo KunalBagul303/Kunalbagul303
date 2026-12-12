@@ -81,16 +81,6 @@ Hi, I'm **Kunal Bagul**, a final-year engineering student passionate about **Web
 
 ---
 
-## 📊 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=KunalBagul303&theme=tokyo-night&hide_border=true&area=true"/>
-
-</div>
-
----
-
 ## 🎯 Currently Exploring
 
 - 🐍 Python Programming
