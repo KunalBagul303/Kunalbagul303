@@ -1,46 +1,128 @@
-# Hey there 👋 I'm Kunal Bagul
-**Aspiring Full-Stack (MERN) Developer | React, Node.js, MongoDB, MySQL | Learning, building, and improving web applications 🚀**
-
-Email Me 👉 ✉️ **kunalbagul315@gmail.com** For Collaboration/Project or Anything Else. 😊😊
-
-
-
-👋 I'm a Computer Engineering student passionate about MERN Stack Development 🚀
-
-💻 Skilled in: HTML | CSS | JavaScript | React | Node.js | MongoDB  
-🛠️ Built personal projects that improved my problem-solving & development skills  
-📚 Always learning, adapting & growing in the fast-paced tech world ⚡  
-🤝 Open to collaboration and excited to work on impactful projects 🌟
-
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/kunal_bagul303) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kunal-bagul) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Kunal_Bagul303) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kunalbagul315@gmail.com) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-
-
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=KunalBagul303&theme=onedark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=KunalBagul303&theme=onedark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=KunalBagul303&theme=onedark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-
-<!-- Snake Game Repo View -->
 
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:00D9FF&height=220&section=header&text=Kunal%20Bagul&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Python%20Developer%20%7C%20Data%20Analyst&descAlignY=60&descSize=17"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Web+Developer;Python+Developer;Aspiring+Data+Analyst;Aspiring+Full+Stack+Developer;Code.+Analyze.+Innovate." alt="Typing SVG"/>
+
+<img src="https://komarev.com/ghpvc/?username=KunalBagul303&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+
 </div>
 
+---
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+## 👨‍💻 About Me
 
+Hi, I'm **Kunal Bagul**, a final-year engineering student passionate about **Web Development, Python and Data Analytics**. I enjoy building websites, exploring data and learning new technologies. I'm constantly improving my technical skills and looking for opportunities to grow as a developer and data analyst.
 
-![](https://github-contributor-stats.vercel.app/api?username=KunalBagul303&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- 🌱 Currently learning Python and Data Analytics.
+- 💻 Interested in Web and Full Stack Development.
+- 📊 Exploring data visualization and problem-solving.
+- 🤝 Open to jobs, internships and collaborations.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=KunalBagul303&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Technical Toolbox
+
+<div align="center">
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark"/>
+
+### 🌐 Web Development
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,bootstrap&theme=dark"/>
+
+### 📊 Data Analytics & Visualization
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+
+### ⚙️ Developer Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,postman,vercel&theme=dark"/>
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|:---|:---|:---|
+| 🎮 Simon Says Game | Interactive memory-based game with dynamic difficulty | HTML, CSS, JavaScript |
+| 🎵 Spotify Clone | Music streaming user interface | HTML, CSS |
+| 🎬 Netflix Clone | Responsive streaming platform interface | HTML, CSS |
+| 🐍 Python Practice | Daily coding, classwork and assignments | Python |
+
+---
+
+## 📈 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=KunalBagul303&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img width="49%" src="https://streak-stats.demolab.com?user=KunalBagul303&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KunalBagul303&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 📊 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=KunalBagul303&theme=tokyo-night&hide_border=true&area=true"/>
+
+</div>
+
+---
+
+## 🎯 Currently Exploring
+
+- 🐍 Python Programming
+- ☕ Java Programming
+- 📊 Data Analytics
+- 📈 Data Visualization
+- 🗄️ SQL & Database Management
+- 🌐 Web & Full Stack Development
+- 🧠 Data Structures & Algorithms
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/KunalBagul303">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Code. Analyze. Innovate.
+
+*"Transforming ideas into applications and data into meaningful insights."*
+
+**Thanks for visiting my profile! 💙**
+
+⭐ Feel free to explore my repositories.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:00D9FF&height=120&section=footer"/>
+
+</div>
