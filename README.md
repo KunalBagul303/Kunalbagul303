@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:00D9FF&height=220&section=header&text=Kunal%20Bagul&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Python%20Developer%20%7C%20Data%20Analyst&descAlignY=60&descSize=17"/>
