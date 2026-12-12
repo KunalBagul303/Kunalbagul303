@@ -52,16 +52,18 @@ Hi, I'm **Kunal Bagul**, a final-year engineering student passionate about **Web
 
 ---
 
+
 ## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-|:---|:---|:---|
-| 🎮 Simon Says Game | Interactive memory-based game with dynamic difficulty | HTML, CSS, JavaScript |
-| 🎵 Spotify Clone | Music streaming user interface | HTML, CSS |
-| 🎬 Netflix Clone | Responsive streaming platform interface | HTML, CSS |
-| 🐍 Python Practice | Daily coding, classwork and assignments | Python |
+| Project | Description |
+|:---|:---|
+| 🤖 **AI Resume Builder** | AI-powered application for creating professional and personalized resumes. |
+| 🌍 **Wanderlust** | Travel and accommodation platform for exploring destinations and property listings. |
+| 📈 **Zerodha Clone** | Stock trading platform clone with a modern and user-friendly interface. |
+| 🎮 **Simon Says Game** | Interactive memory-based game with dynamic difficulty and engaging animations. |
 
 ---
+
 
 ## 📈 GitHub Statistics
 
